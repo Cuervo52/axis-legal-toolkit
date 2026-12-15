@@ -1,0 +1,3 @@
+REGLAMENTO FICTICIO DE EJEMPLO
+Artículo 1o. Este texto se utiliza exclusivamente para probar el analizador.
+Artículo 2 Bis. La referencia al artículo 1 no representa legislación vigente.
